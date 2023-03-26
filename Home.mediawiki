@@ -1,2 +1,0 @@
-Contents:
-* [[howtocreatearelease|How to create a Release]]
