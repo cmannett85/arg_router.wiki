@@ -1,4 +1,4 @@
 All the help information for `arg_router` is held within its own Doxgen documentation (or available online [here](https://cmannett85.github.io/arg_router))
 
 Contents:
-* [How to create a Release](https://github.com/cmannett85/arg_router/wiki/How-to-Create-a-Release.md)
+* [How to create a Release](https://github.com/cmannett85/arg_router/wiki/How-to-Create-a-Release)
