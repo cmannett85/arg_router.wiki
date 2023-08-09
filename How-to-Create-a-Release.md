@@ -23,7 +23,7 @@ Improvements
 ## Update vcpkg
 1. Create a branch of `develop` HEAD and checkout
 2. Make sure the `vcpkg` submodule in `external/vcpkg` has been fetched, and then create a branch at HEAD and checkout
-3. In `vcpkg`, update `vcpkg.json` with the new version
+3. Update `ports/arg-router/vcpkg.json` with the new version
 4. Run `./vcpkg format-manifest ports/arg-router/vcpkg.json` to format the files
 5. Commit the changes.  This is a temporary step needed for the next
 6. Run `./vcpkg x-add-version arg-router`.  This will update the version data
