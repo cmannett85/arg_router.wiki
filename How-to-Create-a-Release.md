@@ -21,16 +21,8 @@ Improvements
 6. If any breakage fixes needed doing post initial merge to `main`, then make sure to clean up the release blurb by manually editing it in GH
 
 ## Update vcpkg
-1. Create a branch of `develop` HEAD and checkout
-2. Make sure the `vcpkg` submodule in `external/vcpkg` has been fetched, and then create a branch at HEAD and checkout
-3. Update `ports/arg-router/vcpkg.json` with the new version
-4. Run `./vcpkg format-manifest ports/arg-router/vcpkg.json` to format the files
-5. Commit the changes.  This is a temporary step needed for the next
-6. Run `./vcpkg x-add-version arg-router`.  This will update the version data
-7. Manually build `scripts/ci/vcpkg_test_project` to test the changes - this _will_ fail due to an incorrect SHA512 value so update it with what `vcpkg` is reporting in the error message
-8. Build again, it should now work
-9. Commit and squash, and run `./vcpkg x-add-version arg-router` again.  Commit and squash any changes
-10. If necessary change the commit message title to `[arg_router] Update to v${VERSION}` and leave the body empty
+1. Run `ci/vcpkg_package_updater.sh` or the Powershell version if on Windows
+10. Commit and squash any changes.  Leave the body empty
 11. Push to `cmannett85/vcpkg`
 12. Go to `microsoft/vcpkg` on GH and create a PR from the branch you made to the upstream `master` branch.  Create a draft first until the pre-commit checks have completed.  Don't forget to update the PR template tasks too
 13.  Once merged into upstream, checkout the merged in commit and then push your new submodule commit for merging into `develop`.  It's advisable to run the unit tests locally first as the other dependencies' versions are likely to have changed (not essential though as this is done as a PR action)
